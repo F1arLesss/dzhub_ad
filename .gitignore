@@ -1,0 +1,20 @@
+# Игнорируем папку со скриншотами/фото и медиафайлы
+photos/
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.webp
+*.WEBP
+*.heic
+*.HEIC
+*.mp4
+*.mov
+*.mkv
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
